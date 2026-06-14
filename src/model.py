@@ -15,18 +15,22 @@ warnings.filterwarnings("ignore")
 
 os.makedirs("models", exist_ok=True)
 
+
+
 FEATURES = [
     "hour", "dayofweek", "month", "is_weekend", "is_peak", "season",
     "pm25_lag_1h", "pm25_lag_3h", "pm25_lag_24h", "pm25_lag_168h",
     "pm25_roll_6h", "pm25_roll_24h", "pm25_roll_72h", "pm25_std_24h",
     "no2_avg", "o3_avg", "pm10_avg"
 ]
+
+
 TARGET  = "pm25_avg"
 SEQ_LEN = 24
 
 # ─────────────────────────────────────────
 # UTILS
-# ─────────────────────────────────────────
+
 
 def load_splits():
     train = pd.read_csv("data/processed/train.csv", parse_dates=["datetime"])

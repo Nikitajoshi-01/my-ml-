@@ -4,6 +4,10 @@ import os
 
 # ─────────────────────────────────────────
 # POLLUTANT BREAKPOINTS — India NAQI standard
+
+
+
+a source fr the data 
 # Single source of truth — imported by dashboard.py
 # ─────────────────────────────────────────
 POLLUTANT_BREAKPOINTS = {
